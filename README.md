@@ -30,3 +30,17 @@ Then from the root of the repo:
     - `cd src`
     - `mkdocs serve`
 - Open browser and go to `http://127.0.0.1:8000/`
+
+## Updating the Learning Roadmap
+
+The Learning Roadmap page at `/roadmap/` serves a bundled copy of the [Robot Optimization Roadmap](https://github.com/RX-00/robot-optimization-roadmap). The exact source revision and third-party notices ship in [SOURCE.txt](src/assets/roadmap/SOURCE.txt), alongside the [roadmap license](src/assets/roadmap/LICENSE.txt). Ordinary MkDocs builds and previews use the committed bundle.
+
+To import a reviewed roadmap commit, use Node 24, npm, Git and Python 3 from the root of this repository. Replace the example revision when importing a newer one.
+
+```bash
+./scripts/update-roadmap.sh c278022d7be6853b3fa5b0c13c50e204e6ffc745
+mkdocs build
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+Open `http://127.0.0.1:8000/roadmap/#R6` and verify the selected topic, resources and navigation before committing the updated assets.
