@@ -32,7 +32,7 @@ As the date of each seminar comes closer, we will update this page with the exac
 
 | Date | Speaker | Title | YouTube |
 | ----------- | ----------- | ----------- | ----------- |
-| Dec. 3, 2026  | Fan Shi | Simulation Is Back: Scaling Contact-Rich, Long-Horizon Manipulation | - |
+| Dec. 3, 2026  | Fan Shi | Simulation Is Back: Scaling Contact-Rich, Long-Horizon Manipulation | [link](https://youtu.be/D9NWeXDxkxg?si=iw82akPEDTuIG4_Y) |
 | Jan, 2027  | Glen Chou | Title announced soon! | - |
 | Feb, 2027 | Tao Pang | Title announced soon! | - |
 | March, 2027 | Nadia Figueroa | Title announced soon! | - |
