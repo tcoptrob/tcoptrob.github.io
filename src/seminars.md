@@ -28,6 +28,10 @@ As the date of each seminar comes closer, we will update this page with the exac
 
 **Link**: [https://dartmouth.zoom.us/j/94765993258?pwd=aErnkjFBqQaOTEgonxZkeNTbojHRbp.1](https://dartmouth.zoom.us/j/94765993258?pwd=aErnkjFBqQaOTEgonxZkeNTbojHRbp.1)
 
+**To never miss a seminar series, be sure to add our live calendar and turn on notifications for events:**
+
+- [Google Calendar](https://calendar.google.com/calendar/embed?src=e4fd79fd797fe21fdabd6b95bef264790d39489283cfee9d18246e3cde7fa9c4%40group.calendar.google.com&ctz=America%2FToronto)
+- [.ICS](https://calendar.google.com/calendar/ical/e4fd79fd797fe21fdabd6b95bef264790d39489283cfee9d18246e3cde7fa9c4%40group.calendar.google.com/public/basic.ics)
 ## Line-Up and Video Links
 
 | Date | Speaker | Title | YouTube |
