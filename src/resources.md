@@ -5,6 +5,8 @@
 
 # Resources
 
+## [Learning Roadmap](roadmap.md)
+
 ## [Projects](resources/projects.md)
 
 ## [Modeling Tools](resources/modeling_tools.md)
